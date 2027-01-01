@@ -1,13 +1,33 @@
+
+body {
+     margin: 0;
+}
 .left-sidebar {
     background-color: rgb(119, 202, 230);
-    width: 30%;
+    width: 70%;
     padding: 30px;
 }
 .main-content {
     background-color: rgb(164, 65, 240);
-    width: 70%;
+    
     padding: 30px;
 }
 .parent-container {
     display:flex;
+}
+.contanct-section p {
+    margin-top:5px;
+}
+.left-sidebar {
+    padding-left: 20px;
+    margin-top: 1px;
+}
+.left-sidebar {
+    margin-bottom: 6PX;
+}
+.main-content {
+    padding-top: 14px;
+}
+.left-sidebar {
+    padding-top: 39px;
 }
